@@ -1,0 +1,8 @@
+{
+  "path": "vendor/qcom/opensource/recovery-ext",
+  "repository": "cloyuri_android_vendor_qcom_opensource_recovery-ext",
+  "source_revision": "e15fdb215d3781c21cf3ebfa4fa460569a14c71d",
+  "history": "current source snapshot; upstream ancestry is not included",
+  "excluded_files": [],
+  "verified_upstream_test_keys": []
+}
